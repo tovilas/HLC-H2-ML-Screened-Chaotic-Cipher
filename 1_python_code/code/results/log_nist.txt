@@ -1,0 +1,45 @@
+Frequency (monobit) 99 / 100 0.99 unif_min 0.94631 pass
+Block frequency 100 / 100 1.0 unif_min 0.97807 pass
+Cumulative sums 199 / 200 0.995 unif_min 0.43727 pass
+Runs 100 / 100 1.0 unif_min 0.33454 pass
+Longest run of ones 98 / 100 0.98 unif_min 0.19169 pass
+Binary matrix rank 100 / 100 1.0 unif_min 0.85138 pass
+DFT (spectral) 99 / 100 0.99 unif_min 0.59555 pass
+Non-overlapping template 14651 / 14800 0.9899 unif_min 0.00953 pass
+Overlapping template 99 / 100 0.99 unif_min 0.45594 pass
+Maurer's universal 98 / 100 0.98 unif_min 0.21331 pass
+Approximate entropy 100 / 100 1.0 unif_min 0.53415 pass
+Random excursions 501 / 504 0.994 unif_min 0.06924 pass
+Random excursions variant 1125 / 1134 0.9921 unif_min 0.12289 pass
+Serial 200 / 200 1.0 unif_min 0.11539 pass
+Linear complexity 100 / 100 1.0 unif_min 0.5749 pass
+Frequency (monobit) 98 / 100 0.98 unif_min 0.79814 pass
+Block frequency 100 / 100 1.0 unif_min 0.99882 pass
+Cumulative sums 198 / 200 0.99 unif_min 0.41902 pass
+Runs 98 / 100 0.98 unif_min 0.05536 pass
+Longest run of ones 98 / 100 0.98 unif_min 0.12962 pass
+Binary matrix rank 97 / 100 0.97 unif_min 0.45594 pass
+DFT (spectral) 99 / 100 0.99 unif_min 0.35049 pass
+Non-overlapping template 14665 / 14800 0.9909 unif_min 0.00953 FAIL
+Overlapping template 98 / 100 0.98 unif_min 0.15376 pass
+Maurer's universal 99 / 100 0.99 unif_min 0.81654 pass
+Approximate entropy 100 / 100 1.0 unif_min 0.81654 pass
+Random excursions 443 / 448 0.9888 unif_min 0.09909 pass
+Random excursions variant 1001 / 1008 0.9931 unif_min 0.1501 pass
+Serial 195 / 200 0.975 unif_min 0.08052 pass
+Linear complexity 99 / 100 0.99 unif_min 0.01919 pass
+Frequency (monobit) 71 / 72 0.9861 unif_min 0.20408 pass
+Block frequency 72 / 72 1.0 unif_min 0.50641 pass
+Cumulative sums 144 / 144 1.0 unif_min 0.15043 pass
+Runs 70 / 72 0.9722 unif_min 0.86234 pass
+Longest run of ones 72 / 72 1.0 unif_min 0.59095 pass
+Binary matrix rank 71 / 72 0.9861 unif_min 0.90395 pass
+DFT (spectral) 71 / 72 0.9861 unif_min 0.76194 pass
+Non-overlapping template 10552 / 10656 0.9902 unif_min 0.0005 FAIL
+Overlapping template 70 / 72 0.9722 unif_min 0.70615 pass
+Maurer's universal 72 / 72 1.0 unif_min 0.10051 pass
+Approximate entropy 71 / 72 0.9861 unif_min 0.42708 pass
+Random excursions 373 / 376 0.992 unif_min 0.17247 pass
+Random excursions variant 841 / 846 0.9941 unif_min 0.03165 pass
+Serial 141 / 144 0.9792 unif_min 0.07809 pass
+Linear complexity 70 / 72 0.9722 unif_min 0.99624 pass

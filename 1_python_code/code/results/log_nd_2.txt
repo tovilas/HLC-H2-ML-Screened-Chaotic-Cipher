@@ -1,0 +1,4 @@
+['C:fwd_only', 'C:xor_chain', 'A:aes_ctr']
+C fwd_only acc 0.5933 [0.5915, 0.5951] p=0.00e+00 auc 0.5962  groups 288/288  1102s
+C xor_chain acc 1.0000 [1.0000, 1.0000] p=0.00e+00 auc 1.0000  groups 288/288  929s
+A aes_ctr acc 0.4975 [0.4949, 0.5000] p=9.74e-01 auc 0.4982  groups 72/144  833s

@@ -1,0 +1,44 @@
+{
+ "screen+verify": {
+  "weak": 0,
+  "keys": 1000,
+  "verifications_mean": 1.041,
+  "time_median_ms": 12.339897000060773,
+  "time_mean_ms": 13.82101846500359,
+  "lyap_mean": 0.346803,
+  "lane_entropy_weak": null,
+  "lane_entropy_ok": 7.8087538250987105
+ },
+ "screen only": {
+  "weak": 31,
+  "keys": 1000,
+  "verifications_mean": 0.0,
+  "time_median_ms": 0.11659600011171278,
+  "time_mean_ms": 0.14660178999906748,
+  "lyap_mean": 0.3439144602851324,
+  "lane_entropy_weak": 6.196796652809387,
+  "lane_entropy_ok": 7.808734991315306
+ },
+ "verify only": {
+  "weak": 19,
+  "keys": 1000,
+  "verifications_mean": 1.709,
+  "time_median_ms": 12.155352999911884,
+  "time_mean_ms": 13.669257617997573,
+  "lyap_mean": 0.2870245,
+  "lane_entropy_weak": 7.478409330468718,
+  "lane_entropy_ok": 7.808711043760934
+ },
+ "neither": {
+  "weak": 431,
+  "keys": 1000,
+  "verifications_mean": 0.0,
+  "time_median_ms": 0.027311000053487078,
+  "time_mean_ms": 0.028060824002523077,
+  "lyap_mean": 0.2647271317829457,
+  "lane_entropy_weak": 3.7631299595855876,
+  "lane_entropy_ok": 7.808616692219254
+ }
+}
+{'n': 5000, 'exact_pass': 0.5664, 'accept': 0.1654, 'precision': 0.9516324062877872, 'recall': 0.2778954802259887, 'lyap_mean_accepted': 0.32630089588797084, 'lyap_mean_exact_pass': 0.28149454133015733, 'lyap_mean_all': 0.10209993856022856}
+68 s

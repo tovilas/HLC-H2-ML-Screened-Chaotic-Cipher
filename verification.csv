@@ -1,0 +1,13 @@
+image,exact_match,cipher_entropy_min,cipher_max_abs_corr,encrypt_s,decrypt_s
+Lenna,True,7.9992,0.003,0.424,0.272
+Pepper,True,7.9992,0.0025,0.17,0.28
+astronaut,True,7.9992,0.0025,0.205,0.288
+baboon,True,7.9993,0.0041,0.23,0.251
+barbara,True,7.9992,0.0054,0.168,0.215
+chelsea,True,7.9993,0.0026,0.215,0.365
+coffee,True,7.9992,0.0048,0.225,0.312
+hubble,True,7.9992,0.0027,0.308,0.349
+ihc,True,7.9993,0.0033,0.187,0.257
+monarch,True,7.9993,0.0036,0.172,0.243
+retina,True,7.9993,0.0051,0.197,0.292
+rocket,True,7.9992,0.006,0.198,0.252

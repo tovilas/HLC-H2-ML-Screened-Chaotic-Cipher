@@ -1,0 +1,5518 @@
+{
+ "crit": {
+  "N": 786432,
+  "npcr_mean": 99.609375,
+  "npcr_crit": 99.59780517491194,
+  "uaci_mean": 33.46354166666667,
+  "uaci_lo": 33.411243754867684,
+  "uaci_hi": 33.51583957846566
+ },
+ "chi2_crit": 293.2478350807012,
+ "stats": [
+  {
+   "image": "Lenna",
+   "scheme": "hlc_h2",
+   "lossless": true,
+   "strict": [
+    {
+     "npcr": 99.60772196451822,
+     "uaci": 33.48246007183798,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60543314615884,
+     "uaci": 33.481309678819436,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.62247212727866,
+     "uaci": 33.48122789968852,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60581461588541,
+     "uaci": 33.43049442066865,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61903889973959,
+     "uaci": 33.429560941808354,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60784912109375,
+     "uaci": 33.44063403559666,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60848490397134,
+     "uaci": 33.44401540319904,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60759480794272,
+     "uaci": 33.47024755540238,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61433410644531,
+     "uaci": 33.48870719959534,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60225423177084,
+     "uaci": 33.484698526220384,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "normal": [
+    {
+     "npcr": 99.60797627766928,
+     "uaci": 33.44961926828023,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61420694986978,
+     "uaci": 33.47149917502808,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61980183919272,
+     "uaci": 33.41538024104498,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60619608561197,
+     "uaci": 33.50749645357817,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61369832356772,
+     "uaci": 33.47767000884013,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60123697916666,
+     "uaci": 33.424681121227785,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60734049479166,
+     "uaci": 33.47829581865298,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61395263671875,
+     "uaci": 33.45453449324066,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6026357014974,
+     "uaci": 33.46236883425245,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61102803548178,
+     "uaci": 33.45269147087546,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "repeat": [
+    {
+     "npcr": 99.61954752604166,
+     "uaci": 33.47207262625103,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60530598958334,
+     "uaci": 33.5183576197406,
+     "npcr_pass": true,
+     "uaci_pass": false
+    },
+    {
+     "npcr": 99.60289001464844,
+     "uaci": 33.469648174211095,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60543314615884,
+     "uaci": 33.456962435853235,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60810343424478,
+     "uaci": 33.44370524088542,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60110982259116,
+     "uaci": 33.47891315136081,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59793090820312,
+     "uaci": 33.42069488724852,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60848490397134,
+     "uaci": 33.43850428761999,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6087392171224,
+     "uaci": 33.471398447074144,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60924784342447,
+     "uaci": 33.47336663140191,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "entropy": [
+    7.9992157357687015,
+    7.999334052891293,
+    7.99939378915702
+   ],
+   "local_entropy": [
+    7.902428392835125,
+    7.902804437705041,
+    7.904241493007798
+   ],
+   "chi2": [
+    285.26953125,
+    242.25390625,
+    220.73046875
+   ],
+   "corr": [
+    0.0011094193638580415,
+    -0.00033495900441765533,
+    0.0015117158419590854
+   ],
+   "max_abs_corr": 0.004034864974139256,
+   "corr_plain": [
+    0.9605276767165942,
+    0.9764713045479931,
+    0.9478421271200274
+   ],
+   "entropy_plain": [
+    7.253102357429206,
+    7.594037916342683,
+    6.9684269460085915
+   ]
+  },
+  {
+   "image": "baboon",
+   "scheme": "hlc_h2",
+   "lossless": true,
+   "strict": [
+    {
+     "npcr": 99.60378011067709,
+     "uaci": 33.48792182074653,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60645039876303,
+     "uaci": 33.490687850254034,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6130625406901,
+     "uaci": 33.444508072597536,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60835774739584,
+     "uaci": 33.445351793875105,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61420694986978,
+     "uaci": 33.42825247571359,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.609375,
+     "uaci": 33.474659639246326,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61585998535156,
+     "uaci": 33.47019569546568,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6178944905599,
+     "uaci": 33.4698112338197,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60454305013022,
+     "uaci": 33.42694750019148,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61344401041666,
+     "uaci": 33.47746157178692,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "normal": [
+    {
+     "npcr": 99.60950215657553,
+     "uaci": 33.48721822102864,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60823059082031,
+     "uaci": 33.50612216525607,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60530598958334,
+     "uaci": 33.49858552022697,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61865743001303,
+     "uaci": 33.49414451449525,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60428873697916,
+     "uaci": 33.472550336052386,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6222178141276,
+     "uaci": 33.48957136565563,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61738586425781,
+     "uaci": 33.47193699257047,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59691365559897,
+     "uaci": 33.465821509267776,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60619608561197,
+     "uaci": 33.46485113006791,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60912068684897,
+     "uaci": 33.447924345926516,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "repeat": [
+    {
+     "npcr": 99.60797627766928,
+     "uaci": 33.441939509772006,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.62310791015625,
+     "uaci": 33.44105240566278,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59678649902344,
+     "uaci": 33.45498826768662,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6185302734375,
+     "uaci": 33.467946769365305,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61433410644531,
+     "uaci": 33.45117855695339,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60530598958334,
+     "uaci": 33.43790839700138,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61102803548178,
+     "uaci": 33.54297712737439,
+     "npcr_pass": true,
+     "uaci_pass": false
+    },
+    {
+     "npcr": 99.62590535481772,
+     "uaci": 33.48389320124208,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61814880371094,
+     "uaci": 33.46175698673024,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60962931315103,
+     "uaci": 33.462789198931524,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "entropy": [
+    7.999328765086808,
+    7.999372283298474,
+    7.999302225094052
+   ],
+   "local_entropy": [
+    7.902371219921517,
+    7.90100833721075,
+    7.899702941142573
+   ],
+   "chi2": [
+    243.33203125,
+    228.12890625,
+    253.109375
+   ],
+   "corr": [
+    -0.0016841862272371072,
+    0.00022844330659305728,
+    0.0020009443999225635
+   ],
+   "max_abs_corr": 0.006803657331054906,
+   "corr_plain": [
+    0.8986299838603432,
+    0.8372856076424463,
+    0.8096637757582371
+   ],
+   "entropy_plain": [
+    7.7066718426165295,
+    7.47443158636626,
+    7.752217171944649
+   ]
+  },
+  {
+   "image": "barbara",
+   "scheme": "hlc_h2",
+   "lossless": true,
+   "strict": [
+    {
+     "npcr": 99.60950215657553,
+     "uaci": 33.472446117525784,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60199991861978,
+     "uaci": 33.479606778013945,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60467020670572,
+     "uaci": 33.50349675596149,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61764017740884,
+     "uaci": 33.49775625989328,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59983825683594,
+     "uaci": 33.46776875015957,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61039225260416,
+     "uaci": 33.484081692165795,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61929321289062,
+     "uaci": 33.475943671332466,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.62120056152344,
+     "uaci": 33.5029532239328,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.603271484375,
+     "uaci": 33.44645830540875,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61573282877603,
+     "uaci": 33.48105985354755,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "normal": [
+    {
+     "npcr": 99.60479736328125,
+     "uaci": 33.50723416197533,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60810343424478,
+     "uaci": 33.45834769454656,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61598714192709,
+     "uaci": 33.49544550079146,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59729512532553,
+     "uaci": 33.497598186817044,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61077372233072,
+     "uaci": 33.499138526667174,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61446126302084,
+     "uaci": 33.50972792681525,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60352579752603,
+     "uaci": 33.44272987515319,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6239980061849,
+     "uaci": 33.52316463694853,
+     "npcr_pass": true,
+     "uaci_pass": false
+    },
+    {
+     "npcr": 99.61102803548178,
+     "uaci": 33.47501318439159,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6191660563151,
+     "uaci": 33.45050188451032,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "repeat": [
+    {
+     "npcr": 99.62081909179688,
+     "uaci": 33.49197437560636,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61268107096353,
+     "uaci": 33.486831764769704,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60378011067709,
+     "uaci": 33.45049939124412,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61980183919272,
+     "uaci": 33.52634504729626,
+     "npcr_pass": true,
+     "uaci_pass": false
+    },
+    {
+     "npcr": 99.60187276204428,
+     "uaci": 33.48130718555326,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61077372233072,
+     "uaci": 33.483040504206244,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60975646972656,
+     "uaci": 33.44193552054611,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61064656575522,
+     "uaci": 33.439080730762356,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61280822753906,
+     "uaci": 33.49595711901297,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.5978037516276,
+     "uaci": 33.505038591771346,
+     "npcr_pass": false,
+     "uaci_pass": true
+    }
+   ],
+   "entropy": [
+    7.999273718343533,
+    7.999171797422834,
+    7.999370391912412
+   ],
+   "local_entropy": [
+    7.90198945530599,
+    7.9021270163147115,
+    7.902231727367125
+   ],
+   "chi2": [
+    264.173828125,
+    300.72265625,
+    229.021484375
+   ],
+   "corr": [
+    0.0008797852500324394,
+    0.0007670657889862426,
+    -0.001567154095060367
+   ],
+   "max_abs_corr": 0.004315480328246166,
+   "corr_plain": [
+    0.9807987178838117,
+    0.988610987131743,
+    0.9724163817084955
+   ],
+   "entropy_plain": [
+    6.864450318420822,
+    6.805719422897198,
+    6.926080962551216
+   ]
+  },
+  {
+   "image": "monarch",
+   "scheme": "hlc_h2",
+   "lossless": true,
+   "strict": [
+    {
+     "npcr": 99.6130625406901,
+     "uaci": 33.45096662932751,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59589640299478,
+     "uaci": 33.4634673673343,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59869384765625,
+     "uaci": 33.44977983462265,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.62043762207031,
+     "uaci": 33.456427879582826,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60797627766928,
+     "uaci": 33.451732062046815,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61140950520834,
+     "uaci": 33.47650565353095,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60950215657553,
+     "uaci": 33.442049712137454,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60886637369791,
+     "uaci": 33.483400033190364,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.5965321858724,
+     "uaci": 33.474500568863604,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.62132771809897,
+     "uaci": 33.44409069983787,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "normal": [
+    {
+     "npcr": 99.59678649902344,
+     "uaci": 33.45992992126863,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.62298075358072,
+     "uaci": 33.512983135148595,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.603271484375,
+     "uaci": 33.44076368543836,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60098266601562,
+     "uaci": 33.408615511227275,
+     "npcr_pass": true,
+     "uaci_pass": false
+    },
+    {
+     "npcr": 99.61509704589844,
+     "uaci": 33.492850509344365,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61102803548178,
+     "uaci": 33.44644683638429,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61458841959634,
+     "uaci": 33.52656345741421,
+     "npcr_pass": true,
+     "uaci_pass": false
+    },
+    {
+     "npcr": 99.61090087890625,
+     "uaci": 33.46625683354396,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.5995839436849,
+     "uaci": 33.44875161164727,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61382548014322,
+     "uaci": 33.47763809503293,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "repeat": [
+    {
+     "npcr": 99.61407979329428,
+     "uaci": 33.4234753776999,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.58826700846353,
+     "uaci": 33.46182879279642,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6222178141276,
+     "uaci": 33.47802205802568,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60467020670572,
+     "uaci": 33.484425762899555,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61318969726562,
+     "uaci": 33.496958913366775,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60467020670572,
+     "uaci": 33.48654005262586,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61636861165366,
+     "uaci": 33.409633262484675,
+     "npcr_pass": true,
+     "uaci_pass": false
+    },
+    {
+     "npcr": 99.60734049479166,
+     "uaci": 33.46192852344388,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61560567220053,
+     "uaci": 33.4975348578559,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61535135904947,
+     "uaci": 33.44186570909288,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "entropy": [
+    7.999330246103591,
+    7.999163362304773,
+    7.999230211821376
+   ],
+   "local_entropy": [
+    7.9036797547711615,
+    7.9037003869035205,
+    7.903876179733384
+   ],
+   "chi2": [
+    243.546875,
+    304.24609375,
+    280.302734375
+   ],
+   "corr": [
+    0.0005584220972154496,
+    0.0003348846977883689,
+    0.0014881053601452868
+   ],
+   "max_abs_corr": 0.00334084586575545,
+   "corr_plain": [
+    0.9671255471959812,
+    0.9719565528913527,
+    0.9524921171342581
+   ],
+   "entropy_plain": [
+    6.785349770602457,
+    6.437695591910736,
+    6.3453241059648295
+   ]
+  },
+  {
+   "image": "Pepper",
+   "scheme": "hlc_h2",
+   "lossless": true,
+   "strict": [
+    {
+     "npcr": 99.61687723795572,
+     "uaci": 33.50128373289421,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60784912109375,
+     "uaci": 33.46272188074448,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61039225260416,
+     "uaci": 33.45054377138225,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61420694986978,
+     "uaci": 33.47793180178972,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6026357014974,
+     "uaci": 33.43156303455627,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59195454915366,
+     "uaci": 33.4729123583027,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59678649902344,
+     "uaci": 33.44983618243847,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60212707519531,
+     "uaci": 33.493832856221914,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61293538411459,
+     "uaci": 33.49334617066228,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.5995839436849,
+     "uaci": 33.47982867870456,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "normal": [
+    {
+     "npcr": 99.62793986002603,
+     "uaci": 33.44080856422973,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61217244466147,
+     "uaci": 33.45665825737847,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61102803548178,
+     "uaci": 33.46845739028033,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61280822753906,
+     "uaci": 33.4840363147212,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6087392171224,
+     "uaci": 33.49580502977558,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61280822753906,
+     "uaci": 33.46580505371094,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.609375,
+     "uaci": 33.460068048215376,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60416158040366,
+     "uaci": 33.459800770080165,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60670471191406,
+     "uaci": 33.488894194559336,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61395263671875,
+     "uaci": 33.5387650034786,
+     "npcr_pass": true,
+     "uaci_pass": false
+    }
+   ],
+   "repeat": [
+    {
+     "npcr": 99.6008555094401,
+     "uaci": 33.46442976808237,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61026509602866,
+     "uaci": 33.49727057164012,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.62170918782553,
+     "uaci": 33.49394455454708,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6222178141276,
+     "uaci": 33.48272136613434,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61153666178384,
+     "uaci": 33.48954892625996,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60759480794272,
+     "uaci": 33.48831176757813,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60810343424478,
+     "uaci": 33.46516378564772,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61395263671875,
+     "uaci": 33.48033880096635,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60034688313803,
+     "uaci": 33.469331030752144,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61636861165366,
+     "uaci": 33.481350568384904,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "entropy": [
+    7.999270067159,
+    7.999295951823261,
+    7.9993455424030335
+   ],
+   "local_entropy": [
+    7.902963608752393,
+    7.901134390257781,
+    7.904296931490077
+   ],
+   "chi2": [
+    265.259765625,
+    255.158203125,
+    237.580078125
+   ],
+   "corr": [
+    0.0007428888832735616,
+    -4.3984918010649687e-05,
+    0.0012182947795726054
+   ],
+   "max_abs_corr": 0.002984003281540189,
+   "corr_plain": [
+    0.9670672558759953,
+    0.9681699099223654,
+    0.9546313760958359
+   ],
+   "entropy_plain": [
+    6.586155142668972,
+    6.892166041277356,
+    6.488105858871247
+   ]
+  },
+  {
+   "image": "astronaut",
+   "scheme": "hlc_h2",
+   "lossless": true,
+   "strict": [
+    {
+     "npcr": 99.60975646972656,
+     "uaci": 33.43375461553437,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6161142985026,
+     "uaci": 33.449266720441436,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60530598958334,
+     "uaci": 33.494533962673614,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61115519205728,
+     "uaci": 33.46707562215967,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61153666178384,
+     "uaci": 33.4650286506204,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61128234863281,
+     "uaci": 33.454389883801824,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60670471191406,
+     "uaci": 33.46020118862975,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60848490397134,
+     "uaci": 33.48507102018867,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59437052408853,
+     "uaci": 33.45728406719133,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60975646972656,
+     "uaci": 33.45567890242034,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "normal": [
+    {
+     "npcr": 99.6026357014974,
+     "uaci": 33.42805999556398,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60492451985678,
+     "uaci": 33.48191653980929,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59182739257812,
+     "uaci": 33.51757872338388,
+     "npcr_pass": false,
+     "uaci_pass": false
+    },
+    {
+     "npcr": 99.6063232421875,
+     "uaci": 33.476728551528026,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60123697916666,
+     "uaci": 33.46892861758962,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59932963053384,
+     "uaci": 33.43117907156352,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61039225260416,
+     "uaci": 33.45492194680607,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60161844889322,
+     "uaci": 33.49423377342473,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59767659505209,
+     "uaci": 33.492728339301216,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6100107828776,
+     "uaci": 33.44697042228349,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "repeat": [
+    {
+     "npcr": 99.61942036946616,
+     "uaci": 33.453085905586185,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6087392171224,
+     "uaci": 33.44535628175424,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.615478515625,
+     "uaci": 33.449699052798195,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.609375,
+     "uaci": 33.4602994233175,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61713155110678,
+     "uaci": 33.45186470380795,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.62387084960938,
+     "uaci": 33.4467594919641,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59983825683594,
+     "uaci": 33.46574072744332,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.62196350097656,
+     "uaci": 33.461011001487186,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61255391438803,
+     "uaci": 33.480356253829655,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60950215657553,
+     "uaci": 33.51390414767795,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "entropy": [
+    7.999236097039042,
+    7.999298836822426,
+    7.999367717719905
+   ],
+   "local_entropy": [
+    7.903595177562344,
+    7.904010963577237,
+    7.903543947611828
+   ],
+   "chi2": [
+    277.00390625,
+    255.08984375,
+    229.744140625
+   ],
+   "corr": [
+    0.0008473858687033092,
+    0.00048235914279501384,
+    0.0007266855018448576
+   ],
+   "max_abs_corr": 0.0024847273036474765,
+   "corr_plain": [
+    0.98007348448029,
+    0.983824974292145,
+    0.9712632103987446
+   ],
+   "entropy_plain": [
+    7.321738896563574,
+    7.413446815255398,
+    7.381765617106236
+   ]
+  },
+  {
+   "image": "chelsea",
+   "scheme": "hlc_h2",
+   "lossless": true,
+   "strict": [
+    {
+     "npcr": 99.60098266601562,
+     "uaci": 33.43246559691585,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60886637369791,
+     "uaci": 33.44404083451414,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60962931315103,
+     "uaci": 33.49711249856388,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60835774739584,
+     "uaci": 33.44974692350899,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59856669108072,
+     "uaci": 33.410299961863,
+     "npcr_pass": true,
+     "uaci_pass": false
+    },
+    {
+     "npcr": 99.59805806477866,
+     "uaci": 33.43076718398948,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61293538411459,
+     "uaci": 33.42772589789497,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59983825683594,
+     "uaci": 33.469535478579445,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61929321289062,
+     "uaci": 33.43395208221635,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60365295410156,
+     "uaci": 33.488421471290344,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "normal": [
+    {
+     "npcr": 99.60428873697916,
+     "uaci": 33.416125228981564,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60403442382812,
+     "uaci": 33.44467711604498,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60225423177084,
+     "uaci": 33.46424975426368,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59716796875,
+     "uaci": 33.46317615384369,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6100107828776,
+     "uaci": 33.45656101999719,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60479736328125,
+     "uaci": 33.459006914126334,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61407979329428,
+     "uaci": 33.4648416556564,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.62412516276041,
+     "uaci": 33.49571926141876,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61967468261719,
+     "uaci": 33.477750292011336,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60543314615884,
+     "uaci": 33.45664978027344,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "repeat": [
+    {
+     "npcr": 99.61891174316406,
+     "uaci": 33.4475194394978,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.62031046549478,
+     "uaci": 33.42870026632072,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60174560546875,
+     "uaci": 33.47813226039113,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61407979329428,
+     "uaci": 33.48433201609094,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6148427327474,
+     "uaci": 33.51731294120839,
+     "npcr_pass": true,
+     "uaci_pass": false
+    },
+    {
+     "npcr": 99.6056874593099,
+     "uaci": 33.469697042228354,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60187276204428,
+     "uaci": 33.44805349711499,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60759480794272,
+     "uaci": 33.45563751420164,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61954752604166,
+     "uaci": 33.46816119025735,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61331685384116,
+     "uaci": 33.427532919092116,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "entropy": [
+    7.9993588996922576,
+    7.99941742610416,
+    7.999223205462002
+   ],
+   "local_entropy": [
+    7.901351469974105,
+    7.901985674774867,
+    7.902013390589639
+   ],
+   "chi2": [
+    232.904296875,
+    211.265625,
+    282.474609375
+   ],
+   "corr": [
+    -0.0002632955016870944,
+    0.00015038882042023297,
+    -2.3079221658731802e-06
+   ],
+   "max_abs_corr": 0.0030026140006549373,
+   "corr_plain": [
+    0.9808890870372008,
+    0.979939634436734,
+    0.9619848706984905
+   ],
+   "entropy_plain": [
+    6.872906720683029,
+    6.918551369040851,
+    7.0830559475399415
+   ]
+  },
+  {
+   "image": "coffee",
+   "scheme": "hlc_h2",
+   "lossless": true,
+   "strict": [
+    {
+     "npcr": 99.61039225260416,
+     "uaci": 33.41045803493923,
+     "npcr_pass": true,
+     "uaci_pass": false
+    },
+    {
+     "npcr": 99.59704081217447,
+     "uaci": 33.42158797519659,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61090087890625,
+     "uaci": 33.43490650451262,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60950215657553,
+     "uaci": 33.51264654421339,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61293538411459,
+     "uaci": 33.43729256025327,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61255391438803,
+     "uaci": 33.44383887995302,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60861206054688,
+     "uaci": 33.49150215099061,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60212707519531,
+     "uaci": 33.47829182942708,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61509704589844,
+     "uaci": 33.449528014737794,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.62234497070312,
+     "uaci": 33.465447020686526,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "normal": [
+    {
+     "npcr": 99.59894816080728,
+     "uaci": 33.49840002122268,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60657755533853,
+     "uaci": 33.417796215979884,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6063232421875,
+     "uaci": 33.41638203539879,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60339864095053,
+     "uaci": 33.433817445842266,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6148427327474,
+     "uaci": 33.427891450769756,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60199991861978,
+     "uaci": 33.46297070870992,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60441589355469,
+     "uaci": 33.45429164911408,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61102803548178,
+     "uaci": 33.46358504949831,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61751302083334,
+     "uaci": 33.46862194584865,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60556030273438,
+     "uaci": 33.438302831712114,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "repeat": [
+    {
+     "npcr": 99.61764017740884,
+     "uaci": 33.450054093903184,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61407979329428,
+     "uaci": 33.41354419982512,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61191813151041,
+     "uaci": 33.436344121795855,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60492451985678,
+     "uaci": 33.428976520214206,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61318969726562,
+     "uaci": 33.450203689874385,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.62348937988281,
+     "uaci": 33.415066089505466,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.62183634440103,
+     "uaci": 33.44198738048279,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61039225260416,
+     "uaci": 33.51342942979601,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6063232421875,
+     "uaci": 33.45379050261055,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61090087890625,
+     "uaci": 33.4885411480673,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "entropy": [
+    7.999398395654575,
+    7.999347080682146,
+    7.999295181451003
+   ],
+   "local_entropy": [
+    7.902399331359778,
+    7.903894334850708,
+    7.902688184645154
+   ],
+   "chi2": [
+    218.904296875,
+    237.197265625,
+    255.9375
+   ],
+   "corr": [
+    -0.001047893585395493,
+    0.0011128950028700512,
+    0.00015648725176494415
+   ],
+   "max_abs_corr": 0.003217389833063948,
+   "corr_plain": [
+    0.987073360054155,
+    0.98557591068207,
+    0.9770525867691622
+   ],
+   "entropy_plain": [
+    7.629267428296981,
+    7.449497062488225,
+    6.706050601094562
+   ]
+  },
+  {
+   "image": "rocket",
+   "scheme": "hlc_h2",
+   "lossless": true,
+   "strict": [
+    {
+     "npcr": 99.61535135904947,
+     "uaci": 33.479884527867135,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59589640299478,
+     "uaci": 33.49778418447457,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6148427327474,
+     "uaci": 33.45829633326312,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60645039876303,
+     "uaci": 33.486792371163965,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60810343424478,
+     "uaci": 33.437843073427295,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61153666178384,
+     "uaci": 33.48612866370506,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60441589355469,
+     "uaci": 33.454830194610395,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.62158203125,
+     "uaci": 33.475368225496574,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60886637369791,
+     "uaci": 33.49034128625409,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6063232421875,
+     "uaci": 33.52521958693959,
+     "npcr_pass": true,
+     "uaci_pass": false
+    }
+   ],
+   "normal": [
+    {
+     "npcr": 99.61051940917969,
+     "uaci": 33.542443568410434,
+     "npcr_pass": true,
+     "uaci_pass": false
+    },
+    {
+     "npcr": 99.61090087890625,
+     "uaci": 33.49197038638046,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61191813151041,
+     "uaci": 33.4208215451708,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59322611490884,
+     "uaci": 33.434457716599006,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60721333821616,
+     "uaci": 33.49680333355673,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60072835286459,
+     "uaci": 33.42060562831904,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60759480794272,
+     "uaci": 33.43193702448428,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61496988932291,
+     "uaci": 33.50395252502042,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61140950520834,
+     "uaci": 33.49313474168964,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.603271484375,
+     "uaci": 33.47870122373494,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "repeat": [
+    {
+     "npcr": 99.60416158040366,
+     "uaci": 33.45460679796007,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60339864095053,
+     "uaci": 33.46335816227533,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61395263671875,
+     "uaci": 33.452850042604936,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61776733398438,
+     "uaci": 33.45220927319495,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6039072672526,
+     "uaci": 33.52600646174811,
+     "npcr_pass": true,
+     "uaci_pass": false
+    },
+    {
+     "npcr": 99.60479736328125,
+     "uaci": 33.44522812787225,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61942036946616,
+     "uaci": 33.46696791306041,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60784912109375,
+     "uaci": 33.47675148957695,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.62120056152344,
+     "uaci": 33.4702759786369,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61662292480469,
+     "uaci": 33.48232094758477,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "entropy": [
+    7.999336274532061,
+    7.999380489711999,
+    7.999317742727772
+   ],
+   "local_entropy": [
+    7.901456141429117,
+    7.903177769588154,
+    7.901982366316743
+   ],
+   "chi2": [
+    241.3125,
+    224.841796875,
+    248.37109375
+   ],
+   "corr": [
+    0.00043353177578031154,
+    -0.00046963978347747175,
+    -0.0011496088873257694
+   ],
+   "max_abs_corr": 0.003610022274779237,
+   "corr_plain": [
+    0.9509030658998974,
+    0.9753047884786504,
+    0.9349421593748847
+   ],
+   "entropy_plain": [
+    6.672264181018136,
+    6.520757638527281,
+    6.6017761616900135
+   ]
+  },
+  {
+   "image": "ihc",
+   "scheme": "hlc_h2",
+   "lossless": true,
+   "strict": [
+    {
+     "npcr": 99.61229960123697,
+     "uaci": 33.47014882206138,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6130625406901,
+     "uaci": 33.48369124668096,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60670471191406,
+     "uaci": 33.46492592805351,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6056874593099,
+     "uaci": 33.458520228566684,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60988362630209,
+     "uaci": 33.443424499112794,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61217244466147,
+     "uaci": 33.442559834399255,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61293538411459,
+     "uaci": 33.45799115748188,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60009256998697,
+     "uaci": 33.50289787342346,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61446126302084,
+     "uaci": 33.46193051805684,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6161142985026,
+     "uaci": 33.46129124460657,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "normal": [
+    {
+     "npcr": 99.62107340494791,
+     "uaci": 33.46200232412301,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.62437947591147,
+     "uaci": 33.45854067334942,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60823059082031,
+     "uaci": 33.46238080193015,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.5941162109375,
+     "uaci": 33.42390471813725,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61433410644531,
+     "uaci": 33.46324147741779,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6063232421875,
+     "uaci": 33.49024753944547,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60352579752603,
+     "uaci": 33.420035667668756,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6063232421875,
+     "uaci": 33.45375858880335,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60784912109375,
+     "uaci": 33.40481377894582,
+     "npcr_pass": true,
+     "uaci_pass": false
+    },
+    {
+     "npcr": 99.61102803548178,
+     "uaci": 33.42453850640191,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "repeat": [
+    {
+     "npcr": 99.60721333821616,
+     "uaci": 33.46901737786585,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6161142985026,
+     "uaci": 33.46150815876481,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61458841959634,
+     "uaci": 33.417963763467625,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60835774739584,
+     "uaci": 33.48224116306679,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60899353027344,
+     "uaci": 33.45342050190845,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61140950520834,
+     "uaci": 33.4552869609758,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61166381835938,
+     "uaci": 33.45428416931551,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61624145507812,
+     "uaci": 33.47821104760263,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60645039876303,
+     "uaci": 33.46731397840711,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60365295410156,
+     "uaci": 33.457503474615756,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "entropy": [
+    7.9993284417254875,
+    7.999317045454636,
+    7.999271916607565
+   ],
+   "local_entropy": [
+    7.9031560698738765,
+    7.902917733656425,
+    7.901773890816851
+   ],
+   "chi2": [
+    244.484375,
+    247.8671875,
+    264.455078125
+   ],
+   "corr": [
+    -0.002884289346547765,
+    0.00031747642222096497,
+    0.0014190126906104938
+   ],
+   "max_abs_corr": 0.004753112356035726,
+   "corr_plain": [
+    0.9684357447419628,
+    0.9764502065898126,
+    0.9545511127957536
+   ],
+   "entropy_plain": [
+    7.110610556681763,
+    7.4117944569421,
+    7.593727263080108
+   ]
+  },
+  {
+   "image": "retina",
+   "scheme": "hlc_h2",
+   "lossless": true,
+   "strict": [
+    {
+     "npcr": 99.62145487467447,
+     "uaci": 33.4656509698606,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61026509602866,
+     "uaci": 33.49469303305632,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60810343424478,
+     "uaci": 33.489290623883015,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60072835286459,
+     "uaci": 33.48988900776782,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60797627766928,
+     "uaci": 33.524241229287945,
+     "npcr_pass": true,
+     "uaci_pass": false
+    },
+    {
+     "npcr": 99.61369832356772,
+     "uaci": 33.478397543913395,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61649576822916,
+     "uaci": 33.44720728257123,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60657755533853,
+     "uaci": 33.51280760920905,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60416158040366,
+     "uaci": 33.464897504818985,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61357116699219,
+     "uaci": 33.45353818407246,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "normal": [
+    {
+     "npcr": 99.61560567220053,
+     "uaci": 33.467608682470384,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60212707519531,
+     "uaci": 33.43625037498723,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61077372233072,
+     "uaci": 33.501735014073994,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61865743001303,
+     "uaci": 33.49780712252349,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60797627766928,
+     "uaci": 33.44663333269506,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59398905436197,
+     "uaci": 33.48336512746375,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60416158040366,
+     "uaci": 33.481287239423764,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60912068684897,
+     "uaci": 33.46006854686862,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60772196451822,
+     "uaci": 33.48912906023413,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60187276204428,
+     "uaci": 33.45966264313343,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "repeat": [
+    {
+     "npcr": 99.61675008138022,
+     "uaci": 33.45162684621375,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60276285807291,
+     "uaci": 33.51107079998341,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60950215657553,
+     "uaci": 33.506438311408544,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61636861165366,
+     "uaci": 33.50799909604141,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6026357014974,
+     "uaci": 33.42304354399637,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61585998535156,
+     "uaci": 33.53612912246604,
+     "npcr_pass": true,
+     "uaci_pass": false
+    },
+    {
+     "npcr": 99.60352579752603,
+     "uaci": 33.449833190519044,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6161142985026,
+     "uaci": 33.5054400076274,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59271748860678,
+     "uaci": 33.460718292036866,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61102803548178,
+     "uaci": 33.446742537754034,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "entropy": [
+    7.9993335238332675,
+    7.99931429351042,
+    7.9993145086947575
+   ],
+   "local_entropy": [
+    7.903156585279468,
+    7.900813862257908,
+    7.902790353007457
+   ],
+   "chi2": [
+    241.982421875,
+    249.234375,
+    248.947265625
+   ],
+   "corr": [
+    -0.0005817062238515706,
+    0.0010480000208783616,
+    0.0007053031548665207
+   ],
+   "max_abs_corr": 0.004525199440561689,
+   "corr_plain": [
+    0.9927406897195533,
+    0.9925711062169786,
+    0.9871765568755233
+   ],
+   "entropy_plain": [
+    5.929676414545129,
+    5.61668116092965,
+    5.355787008706475
+   ]
+  },
+  {
+   "image": "hubble",
+   "scheme": "hlc_h2",
+   "lossless": true,
+   "strict": [
+    {
+     "npcr": 99.60454305013022,
+     "uaci": 33.45093870474622,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61026509602866,
+     "uaci": 33.43039319406147,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61382548014322,
+     "uaci": 33.485335306404465,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61713155110678,
+     "uaci": 33.433538698682604,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61166381835938,
+     "uaci": 33.43507953718598,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61496988932291,
+     "uaci": 33.48028045853758,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60950215657553,
+     "uaci": 33.41974894205729,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6124267578125,
+     "uaci": 33.48003262787863,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.5947519938151,
+     "uaci": 33.424869612151504,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61268107096353,
+     "uaci": 33.48350275575725,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "normal": [
+    {
+     "npcr": 99.60289001464844,
+     "uaci": 33.44946169385723,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61064656575522,
+     "uaci": 33.455775142495156,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61102803548178,
+     "uaci": 33.481117198669835,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60861206054688,
+     "uaci": 33.48038766898361,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61395263671875,
+     "uaci": 33.431040445963546,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61115519205728,
+     "uaci": 33.43082203584558,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60479736328125,
+     "uaci": 33.44959184235217,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61802164713541,
+     "uaci": 33.44363991731132,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60212707519531,
+     "uaci": 33.43622793559155,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.62476094563803,
+     "uaci": 33.46884384653927,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "repeat": [
+    {
+     "npcr": 99.60683186848959,
+     "uaci": 33.41857062445747,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61687723795572,
+     "uaci": 33.439797794117645,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61153666178384,
+     "uaci": 33.483090369529975,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60975646972656,
+     "uaci": 33.463785508099726,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61255391438803,
+     "uaci": 33.46515830046211,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6056874593099,
+     "uaci": 33.383956111334506,
+     "npcr_pass": true,
+     "uaci_pass": false
+    },
+    {
+     "npcr": 99.60746765136719,
+     "uaci": 33.464168473785996,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60505167643228,
+     "uaci": 33.434086718590436,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61662292480469,
+     "uaci": 33.43031241223702,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61764017740884,
+     "uaci": 33.4924396190768,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "entropy": [
+    7.999347456622637,
+    7.9993127206209795,
+    7.999247456161484
+   ],
+   "local_entropy": [
+    7.902486690196745,
+    7.90172779948861,
+    7.905434711472617
+   ],
+   "chi2": [
+    236.9609375,
+    249.927734375,
+    274.271484375
+   ],
+   "corr": [
+    -0.0004286980559775702,
+    0.0010456900612200483,
+    0.0015519925270175731
+   ],
+   "max_abs_corr": 0.00422531514533312,
+   "corr_plain": [
+    0.8491545332595178,
+    0.8437038330932048,
+    0.7564261028694435
+   ],
+   "entropy_plain": [
+    4.728856308020846,
+    4.735563486136711,
+    4.994344891645123
+   ]
+  },
+  {
+   "image": "Lenna",
+   "scheme": "aes_gcm",
+   "lossless": true,
+   "normal": [
+    {
+     "npcr": 99.61636861165366,
+     "uaci": 33.45401639252706,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60759480794272,
+     "uaci": 33.464057772767305,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6026357014974,
+     "uaci": 33.455602608475026,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60034688313803,
+     "uaci": 33.43719582152523,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.58890279134116,
+     "uaci": 33.46839854919833,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60708618164062,
+     "uaci": 33.4733023051343,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.62056477864584,
+     "uaci": 33.47069883658216,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60835774739584,
+     "uaci": 33.46721674102584,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61191813151041,
+     "uaci": 33.458948073044326,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60276285807291,
+     "uaci": 33.46518572639017,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "repeat": [
+    {
+     "npcr": 99.60187276204428,
+     "uaci": 33.47741669299556,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60187276204428,
+     "uaci": 33.50472493888506,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60428873697916,
+     "uaci": 33.47513236251532,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60187276204428,
+     "uaci": 33.45874412387026,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61738586425781,
+     "uaci": 33.48145628287122,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.62056477864584,
+     "uaci": 33.4747449089499,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60505167643228,
+     "uaci": 33.48744012171927,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61382548014322,
+     "uaci": 33.512859967798974,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60289001464844,
+     "uaci": 33.479050779654315,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6087392171224,
+     "uaci": 33.47671259462444,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "entropy": [
+    7.99932670822251,
+    7.999289982493442,
+    7.999348128912545
+   ],
+   "local_entropy": [
+    7.900746860767445,
+    7.902288466168277,
+    7.904021567845683
+   ],
+   "chi2": [
+    243.767578125,
+    257.921875,
+    237.70703125
+   ],
+   "corr": [
+    -0.0016822172591147526,
+    0.0004299895979505907,
+    0.0011794927602052235
+   ],
+   "max_abs_corr": 0.004368972018819188,
+   "corr_plain": [
+    0.9605276767165942,
+    0.9764713045479931,
+    0.9478421271200274
+   ],
+   "entropy_plain": [
+    7.253102357429206,
+    7.594037916342683,
+    6.9684269460085915
+   ]
+  },
+  {
+   "image": "baboon",
+   "scheme": "aes_gcm",
+   "lossless": true,
+   "normal": [
+    {
+     "npcr": 99.6130625406901,
+     "uaci": 33.51098004509421,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60365295410156,
+     "uaci": 33.45336664735881,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59551493326822,
+     "uaci": 33.41452006421058,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.62247212727866,
+     "uaci": 33.50738176333359,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6130625406901,
+     "uaci": 33.46509148092831,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59576924641928,
+     "uaci": 33.424761903052236,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61624145507812,
+     "uaci": 33.46702426087623,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61420694986978,
+     "uaci": 33.433464399350235,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61802164713541,
+     "uaci": 33.45910115958819,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61649576822916,
+     "uaci": 33.43274484272876,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "repeat": [
+    {
+     "npcr": 99.60136413574219,
+     "uaci": 33.44147077572892,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.62145487467447,
+     "uaci": 33.456144644544004,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59894816080728,
+     "uaci": 33.481107225605086,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60606892903647,
+     "uaci": 33.47056220559513,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60505167643228,
+     "uaci": 33.48312228333717,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60187276204428,
+     "uaci": 33.46016478694342,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60772196451822,
+     "uaci": 33.435555252374385,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61535135904947,
+     "uaci": 33.49568086511949,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60454305013022,
+     "uaci": 33.45534679936428,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60670471191406,
+     "uaci": 33.47641489864175,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "entropy": [
+    7.999218192081904,
+    7.999315919028714,
+    7.999359734534213
+   ],
+   "local_entropy": [
+    7.902911665406395,
+    7.90393178126952,
+    7.900749002214279
+   ],
+   "chi2": [
+    284.345703125,
+    249.47265625,
+    233.294921875
+   ],
+   "corr": [
+    0.0002832941413366922,
+    0.0016685128016507955,
+    0.0003300904440950105
+   ],
+   "max_abs_corr": 0.003852761274519012,
+   "corr_plain": [
+    0.8986299838603432,
+    0.8372856076424463,
+    0.8096637757582371
+   ],
+   "entropy_plain": [
+    7.7066718426165295,
+    7.47443158636626,
+    7.752217171944649
+   ]
+  },
+  {
+   "image": "barbara",
+   "scheme": "aes_gcm",
+   "lossless": true,
+   "normal": [
+    {
+     "npcr": 99.59932963053384,
+     "uaci": 33.423740661222176,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61077372233072,
+     "uaci": 33.44758925095103,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.62158203125,
+     "uaci": 33.46340204376021,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61293538411459,
+     "uaci": 33.483068428787526,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61102803548178,
+     "uaci": 33.49150364695032,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60721333821616,
+     "uaci": 33.46834818522135,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60772196451822,
+     "uaci": 33.470458485721764,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61420694986978,
+     "uaci": 33.44774682537403,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60161844889322,
+     "uaci": 33.4555233226103,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.62514241536459,
+     "uaci": 33.4452356076708,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "repeat": [
+    {
+     "npcr": 99.62132771809897,
+     "uaci": 33.45765855577257,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.5965321858724,
+     "uaci": 33.468431958965226,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59093729654947,
+     "uaci": 33.482072119619325,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61496988932291,
+     "uaci": 33.50245407204223,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60110982259116,
+     "uaci": 33.48820306117239,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60975646972656,
+     "uaci": 33.43163484062244,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60746765136719,
+     "uaci": 33.4689605313968,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61471557617188,
+     "uaci": 33.46823499093648,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61128234863281,
+     "uaci": 33.43075022977941,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59983825683594,
+     "uaci": 33.4528176301445,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "entropy": [
+    7.999249363453059,
+    7.999323963891623,
+    7.999308969779914
+   ],
+   "local_entropy": [
+    7.901678291226228,
+    7.902255701190334,
+    7.902630842211476
+   ],
+   "chi2": [
+    272.5703125,
+    246.484375,
+    251.2890625
+   ],
+   "corr": [
+    -0.0007886340961542957,
+    0.0012357028788185492,
+    0.0008995967658198762
+   ],
+   "max_abs_corr": 0.003765118522803427,
+   "corr_plain": [
+    0.9807987178838117,
+    0.988610987131743,
+    0.9724163817084955
+   ],
+   "entropy_plain": [
+    6.864450318420822,
+    6.805719422897198,
+    6.926080962551216
+   ]
+  },
+  {
+   "image": "monarch",
+   "scheme": "aes_gcm",
+   "lossless": true,
+   "normal": [
+    {
+     "npcr": 99.60962931315103,
+     "uaci": 33.43205271203533,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60988362630209,
+     "uaci": 33.454254250121274,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61713155110678,
+     "uaci": 33.429984298406865,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6002197265625,
+     "uaci": 33.43615064433976,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60467020670572,
+     "uaci": 33.43547247593699,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6087392171224,
+     "uaci": 33.473989947948574,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61687723795572,
+     "uaci": 33.49564197016697,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.5941162109375,
+     "uaci": 33.45935198216657,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59805806477866,
+     "uaci": 33.47728405123442,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61624145507812,
+     "uaci": 33.49095064051011,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "repeat": [
+    {
+     "npcr": 99.60365295410156,
+     "uaci": 33.44984366223703,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61471557617188,
+     "uaci": 33.502152386833636,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60950215657553,
+     "uaci": 33.46350576363359,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.5965321858724,
+     "uaci": 33.492558797200516,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61013793945312,
+     "uaci": 33.47271090239481,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60784912109375,
+     "uaci": 33.478903676949294,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60174560546875,
+     "uaci": 33.47619299795113,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61471557617188,
+     "uaci": 33.46015830445134,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6148427327474,
+     "uaci": 33.47745957717397,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60378011067709,
+     "uaci": 33.518623401916095,
+     "npcr_pass": true,
+     "uaci_pass": false
+    }
+   ],
+   "entropy": [
+    7.99937007883618,
+    7.999285904648877,
+    7.999166778457063
+   ],
+   "local_entropy": [
+    7.9020066172502075,
+    7.900899217741098,
+    7.903723049151765
+   ],
+   "chi2": [
+    228.642578125,
+    259.435546875,
+    303.611328125
+   ],
+   "corr": [
+    -0.0010308659268749765,
+    -0.0011971640077107664,
+    -0.001342377872989566
+   ],
+   "max_abs_corr": 0.00425841889660587,
+   "corr_plain": [
+    0.9671255471959812,
+    0.9719565528913527,
+    0.9524921171342581
+   ],
+   "entropy_plain": [
+    6.785349770602457,
+    6.437695591910736,
+    6.3453241059648295
+   ]
+  },
+  {
+   "image": "Pepper",
+   "scheme": "aes_gcm",
+   "lossless": true,
+   "normal": [
+    {
+     "npcr": 99.60238138834634,
+     "uaci": 33.46833322562423,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60708618164062,
+     "uaci": 33.483695235906865,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60314432779947,
+     "uaci": 33.444642708971614,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61814880371094,
+     "uaci": 33.448154723722176,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61446126302084,
+     "uaci": 33.3828007317836,
+     "npcr_pass": true,
+     "uaci_pass": false
+    },
+    {
+     "npcr": 99.59195454915366,
+     "uaci": 33.46707811542586,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61140950520834,
+     "uaci": 33.509103114308864,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61585998535156,
+     "uaci": 33.46432554955576,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59487915039062,
+     "uaci": 33.447856529086245,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.609375,
+     "uaci": 33.4276007359324,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "repeat": [
+    {
+     "npcr": 99.6087392171224,
+     "uaci": 33.47335566103069,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61102803548178,
+     "uaci": 33.432553359885624,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61738586425781,
+     "uaci": 33.4556784037671,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61929321289062,
+     "uaci": 33.49377202052696,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59920247395834,
+     "uaci": 33.43607185712827,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60416158040366,
+     "uaci": 33.50425221561606,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61344401041666,
+     "uaci": 33.41381097930709,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.609375,
+     "uaci": 33.475981070325275,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61738586425781,
+     "uaci": 33.489345974392364,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61039225260416,
+     "uaci": 33.453757092843645,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "entropy": [
+    7.999355658861346,
+    7.999237346959082,
+    7.9993275245097575
+   ],
+   "local_entropy": [
+    7.904765555726821,
+    7.902834320823044,
+    7.904879472984694
+   ],
+   "chi2": [
+    233.59765625,
+    276.736328125,
+    244.71875
+   ],
+   "corr": [
+    0.00125057840571177,
+    0.0008513922210396971,
+    -0.0006707607749558319
+   ],
+   "max_abs_corr": 0.004264792680392738,
+   "corr_plain": [
+    0.9670672558759953,
+    0.9681699099223654,
+    0.9546313760958359
+   ],
+   "entropy_plain": [
+    6.586155142668972,
+    6.892166041277356,
+    6.488105858871247
+   ]
+  },
+  {
+   "image": "astronaut",
+   "scheme": "aes_gcm",
+   "lossless": true,
+   "normal": [
+    {
+     "npcr": 99.62145487467447,
+     "uaci": 33.422044242908754,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61090087890625,
+     "uaci": 33.43898897856669,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6161142985026,
+     "uaci": 33.446792403077765,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.62285359700522,
+     "uaci": 33.432468090182034,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.62425231933594,
+     "uaci": 33.40119654836218,
+     "npcr_pass": true,
+     "uaci_pass": false
+    },
+    {
+     "npcr": 99.6039072672526,
+     "uaci": 33.463288350822104,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60530598958334,
+     "uaci": 33.4642352933198,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61128234863281,
+     "uaci": 33.46840802360984,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61115519205728,
+     "uaci": 33.40610479217729,
+     "npcr_pass": true,
+     "uaci_pass": false
+    },
+    {
+     "npcr": 99.61026509602866,
+     "uaci": 33.463012096928615,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "repeat": [
+    {
+     "npcr": 99.6026357014974,
+     "uaci": 33.427723404628786,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59907531738281,
+     "uaci": 33.45581004822176,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60060119628906,
+     "uaci": 33.44252393136617,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61153666178384,
+     "uaci": 33.46542408263761,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.62272644042969,
+     "uaci": 33.45856809927747,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60962931315103,
+     "uaci": 33.47003313451032,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61827596028647,
+     "uaci": 33.40415954589844,
+     "npcr_pass": true,
+     "uaci_pass": false
+    },
+    {
+     "npcr": 99.6063232421875,
+     "uaci": 33.435556249680864,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61318969726562,
+     "uaci": 33.49110871358634,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60378011067709,
+     "uaci": 33.466636308657584,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "entropy": [
+    7.999321876061596,
+    7.999264297780108,
+    7.999193724518806
+   ],
+   "local_entropy": [
+    7.903182363066141,
+    7.903345519903497,
+    7.904885930350927
+   ],
+   "chi2": [
+    246.705078125,
+    267.16796875,
+    293.572265625
+   ],
+   "corr": [
+    0.0012147716967860396,
+    -0.0012043812835048995,
+    -0.0007113324477284404
+   ],
+   "max_abs_corr": 0.002812227261788948,
+   "corr_plain": [
+    0.98007348448029,
+    0.983824974292145,
+    0.9712632103987446
+   ],
+   "entropy_plain": [
+    7.321738896563574,
+    7.413446815255398,
+    7.381765617106236
+   ]
+  },
+  {
+   "image": "chelsea",
+   "scheme": "aes_gcm",
+   "lossless": true,
+   "normal": [
+    {
+     "npcr": 99.59208170572916,
+     "uaci": 33.43700932521447,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60161844889322,
+     "uaci": 33.452930325776144,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61357116699219,
+     "uaci": 33.48021064708435,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61204528808594,
+     "uaci": 33.46124836042816,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61395263671875,
+     "uaci": 33.45585043913399,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61128234863281,
+     "uaci": 33.45032735587725,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6063232421875,
+     "uaci": 33.470984564887154,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60517883300781,
+     "uaci": 33.483430949691076,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61217244466147,
+     "uaci": 33.47410563549964,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59843953450522,
+     "uaci": 33.48098605286842,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "repeat": [
+    {
+     "npcr": 99.60238138834634,
+     "uaci": 33.483912648718345,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60136413574219,
+     "uaci": 33.416245903065004,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60276285807291,
+     "uaci": 33.44808142169629,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6039072672526,
+     "uaci": 33.44280217987261,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60721333821616,
+     "uaci": 33.490172741459865,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6063232421875,
+     "uaci": 33.46463172264348,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.5995839436849,
+     "uaci": 33.437917871412886,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59742228190103,
+     "uaci": 33.46654505511515,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60950215657553,
+     "uaci": 33.49297417534722,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60975646972656,
+     "uaci": 33.496101229798555,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "entropy": [
+    7.999249586992828,
+    7.999195881800986,
+    7.999185351724101
+   ],
+   "local_entropy": [
+    7.8991587303158175,
+    7.903614308472082,
+    7.904907955223559
+   ],
+   "chi2": [
+    273.423828125,
+    291.78515625,
+    295.416015625
+   ],
+   "corr": [
+    0.000591636331499164,
+    0.0016386205529172488,
+    0.0008517104779772935
+   ],
+   "max_abs_corr": 0.0023041265553347305,
+   "corr_plain": [
+    0.9808890870372008,
+    0.979939634436734,
+    0.9619848706984905
+   ],
+   "entropy_plain": [
+    6.872906720683029,
+    6.918551369040851,
+    7.0830559475399415
+   ]
+  },
+  {
+   "image": "coffee",
+   "scheme": "aes_gcm",
+   "lossless": true,
+   "normal": [
+    {
+     "npcr": 99.61420694986978,
+     "uaci": 33.474451202193116,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59271748860678,
+     "uaci": 33.47281312630847,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6056874593099,
+     "uaci": 33.478663326088906,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59564208984375,
+     "uaci": 33.51142783570133,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60110982259116,
+     "uaci": 33.522809097190304,
+     "npcr_pass": true,
+     "uaci_pass": false
+    },
+    {
+     "npcr": 99.59576924641928,
+     "uaci": 33.454226325539985,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59131876627603,
+     "uaci": 33.492206748014965,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60899353027344,
+     "uaci": 33.46797469394659,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60238138834634,
+     "uaci": 33.43518425436581,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61229960123697,
+     "uaci": 33.52295669854856,
+     "npcr_pass": true,
+     "uaci_pass": false
+    }
+   ],
+   "repeat": [
+    {
+     "npcr": 99.60912068684897,
+     "uaci": 33.482489991032224,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6100107828776,
+     "uaci": 33.50561653087341,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60683186848959,
+     "uaci": 33.4945738549326,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61090087890625,
+     "uaci": 33.44121047873902,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61433410644531,
+     "uaci": 33.44894010257098,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60110982259116,
+     "uaci": 33.51339851329529,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.603271484375,
+     "uaci": 33.415979622236264,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6039072672526,
+     "uaci": 33.45707263821869,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59907531738281,
+     "uaci": 33.46736434238409,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60123697916666,
+     "uaci": 33.4721858205359,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "entropy": [
+    7.999295222722076,
+    7.999292483122202,
+    7.999285738801776
+   ],
+   "local_entropy": [
+    7.903060934960533,
+    7.903559145441883,
+    7.898487067430411
+   ],
+   "chi2": [
+    256.416015625,
+    256.873046875,
+    259.171875
+   ],
+   "corr": [
+    -0.003081319250134935,
+    0.001438250832057321,
+    -0.0007181209619185205
+   ],
+   "max_abs_corr": 0.006405375877074797,
+   "corr_plain": [
+    0.987073360054155,
+    0.98557591068207,
+    0.9770525867691622
+   ],
+   "entropy_plain": [
+    7.629267428296981,
+    7.449497062488225,
+    6.706050601094562
+   ]
+  },
+  {
+   "image": "rocket",
+   "scheme": "aes_gcm",
+   "lossless": true,
+   "normal": [
+    {
+     "npcr": 99.62310791015625,
+     "uaci": 33.43077765570747,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60645039876303,
+     "uaci": 33.42523761824066,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60835774739584,
+     "uaci": 33.46490448596431,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.62387084960938,
+     "uaci": 33.42257879917918,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61191813151041,
+     "uaci": 33.48314322677312,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60517883300781,
+     "uaci": 33.45957986669603,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.5978037516276,
+     "uaci": 33.42779820261438,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60619608561197,
+     "uaci": 33.462023267558976,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61802164713541,
+     "uaci": 33.473146226671005,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61929321289062,
+     "uaci": 33.47353417888965,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "repeat": [
+    {
+     "npcr": 99.60772196451822,
+     "uaci": 33.46713097266902,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61662292480469,
+     "uaci": 33.41642491957721,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61217244466147,
+     "uaci": 33.4708289850771,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60734049479166,
+     "uaci": 33.4460329541973,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60289001464844,
+     "uaci": 33.51387722040314,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60746765136719,
+     "uaci": 33.44149321512459,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61675008138022,
+     "uaci": 33.466882144703575,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59856669108072,
+     "uaci": 33.46070432974622,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60352579752603,
+     "uaci": 33.474001915626275,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61725870768228,
+     "uaci": 33.44106586930018,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "entropy": [
+    7.999211763339544,
+    7.999313306206305,
+    7.999298019758259
+   ],
+   "local_entropy": [
+    7.9020444527469165,
+    7.901471118487422,
+    7.900862887387215
+   ],
+   "chi2": [
+    285.83203125,
+    249.240234375,
+    255.087890625
+   ],
+   "corr": [
+    0.0002605450430648467,
+    -0.00016551707667973635,
+    -0.0011066516844782026
+   ],
+   "max_abs_corr": 0.0022617995016184244,
+   "corr_plain": [
+    0.9509030658998974,
+    0.9753047884786504,
+    0.9349421593748847
+   ],
+   "entropy_plain": [
+    6.672264181018136,
+    6.520757638527281,
+    6.6017761616900135
+   ]
+  },
+  {
+   "image": "ihc",
+   "scheme": "aes_gcm",
+   "lossless": true,
+   "normal": [
+    {
+     "npcr": 99.60912068684897,
+     "uaci": 33.41078914068882,
+     "npcr_pass": true,
+     "uaci_pass": false
+    },
+    {
+     "npcr": 99.609375,
+     "uaci": 33.467975691253066,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60352579752603,
+     "uaci": 33.47035326988868,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6161142985026,
+     "uaci": 33.47812328463286,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61191813151041,
+     "uaci": 33.48007850397646,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60848490397134,
+     "uaci": 33.44387578029259,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59551493326822,
+     "uaci": 33.44568190231822,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61395263671875,
+     "uaci": 33.47355961020476,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.62069193522134,
+     "uaci": 33.49278568442351,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.58623250325522,
+     "uaci": 33.49894804113052,
+     "npcr_pass": false,
+     "uaci_pass": true
+    }
+   ],
+   "repeat": [
+    {
+     "npcr": 99.60797627766928,
+     "uaci": 33.44896353927314,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60454305013022,
+     "uaci": 33.48596011891085,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60772196451822,
+     "uaci": 33.48726559308619,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60784912109375,
+     "uaci": 33.44828686683006,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61446126302084,
+     "uaci": 33.45788045646319,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.62107340494791,
+     "uaci": 33.47206913567835,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60581461588541,
+     "uaci": 33.41776081160003,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61166381835938,
+     "uaci": 33.470251045975026,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6069590250651,
+     "uaci": 33.4578994052862,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59996541341147,
+     "uaci": 33.43726563297846,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "entropy": [
+    7.999377390668844,
+    7.999289435383101,
+    7.999254636363171
+   ],
+   "local_entropy": [
+    7.900207712939013,
+    7.901781910584784,
+    7.902239041662342
+   ],
+   "chi2": [
+    226.298828125,
+    257.59765625,
+    270.177734375
+   ],
+   "corr": [
+    -0.0005600439532281429,
+    0.0010584048130916324,
+    0.002453566072279803
+   ],
+   "max_abs_corr": 0.005932135324982673,
+   "corr_plain": [
+    0.9684357447419628,
+    0.9764502065898126,
+    0.9545511127957536
+   ],
+   "entropy_plain": [
+    7.110610556681763,
+    7.4117944569421,
+    7.593727263080108
+   ]
+  },
+  {
+   "image": "retina",
+   "scheme": "aes_gcm",
+   "lossless": true,
+   "normal": [
+    {
+     "npcr": 99.61725870768228,
+     "uaci": 33.460472954644096,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6039072672526,
+     "uaci": 33.47463969311683,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6178944905599,
+     "uaci": 33.49219328437756,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61153666178384,
+     "uaci": 33.50125730427263,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.62285359700522,
+     "uaci": 33.42940137277242,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60517883300781,
+     "uaci": 33.48903581207874,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61535135904947,
+     "uaci": 33.47682977813521,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.62031046549478,
+     "uaci": 33.47215739730136,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61204528808594,
+     "uaci": 33.46922631357231,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61585998535156,
+     "uaci": 33.504579332139755,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "repeat": [
+    {
+     "npcr": 99.60365295410156,
+     "uaci": 33.46748701108047,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61217244466147,
+     "uaci": 33.482259613236565,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61191813151041,
+     "uaci": 33.471285252789265,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60899353027344,
+     "uaci": 33.47292781655306,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.609375,
+     "uaci": 33.47420486749388,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61369832356772,
+     "uaci": 33.47640293096406,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60924784342447,
+     "uaci": 33.46605787090226,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61929321289062,
+     "uaci": 33.460713804157734,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59754943847656,
+     "uaci": 33.47114762449577,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60861206054688,
+     "uaci": 33.443800483653746,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "entropy": [
+    7.99917865302701,
+    7.999384291992292,
+    7.999412032492292
+   ],
+   "local_entropy": [
+    7.901787031178822,
+    7.902997294738425,
+    7.901700428201267
+   ],
+   "chi2": [
+    298.70703125,
+    223.26171875,
+    213.97265625
+   ],
+   "corr": [
+    -0.00020148705819957196,
+    0.0012075456224395912,
+    0.0008341000690709222
+   ],
+   "max_abs_corr": 0.003104422059088633,
+   "corr_plain": [
+    0.9927406897195533,
+    0.9925711062169786,
+    0.9871765568755233
+   ],
+   "entropy_plain": [
+    5.929676414545129,
+    5.61668116092965,
+    5.355787008706475
+   ]
+  },
+  {
+   "image": "hubble",
+   "scheme": "aes_gcm",
+   "lossless": true,
+   "normal": [
+    {
+     "npcr": 99.6087392171224,
+     "uaci": 33.48879745583129,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61891174316406,
+     "uaci": 33.45515282325495,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6130625406901,
+     "uaci": 33.47946964837367,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60797627766928,
+     "uaci": 33.49792530334074,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60924784342447,
+     "uaci": 33.446447335037526,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59729512532553,
+     "uaci": 33.46357856700623,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6117909749349,
+     "uaci": 33.46385581820619,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60848490397134,
+     "uaci": 33.46367081785513,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59678649902344,
+     "uaci": 33.481530083550346,
+     "npcr_pass": false,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6002197265625,
+     "uaci": 33.436058892144096,
+     "npcr_pass": true,
+     "uaci_pass": true
+    }
+   ],
+   "repeat": [
+    {
+     "npcr": 99.61738586425781,
+     "uaci": 33.48511689628651,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61140950520834,
+     "uaci": 33.44161837708716,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.6161142985026,
+     "uaci": 33.492894889482486,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60746765136719,
+     "uaci": 33.4133891186683,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60962931315103,
+     "uaci": 33.444296643624895,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61204528808594,
+     "uaci": 33.44909568238102,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61217244466147,
+     "uaci": 33.48408019620609,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.60505167643228,
+     "uaci": 33.438562630048764,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.61687723795572,
+     "uaci": 33.45896353129468,
+     "npcr_pass": true,
+     "uaci_pass": true
+    },
+    {
+     "npcr": 99.59754943847656,
+     "uaci": 33.50309434279897,
+     "npcr_pass": false,
+     "uaci_pass": true
+    }
+   ],
+   "entropy": [
+    7.999408210693084,
+    7.999343483412704,
+    7.999237659926145
+   ],
+   "local_entropy": [
+    7.899933374948936,
+    7.902088005332331,
+    7.90294193382033
+   ],
+   "chi2": [
+    215.392578125,
+    238.291015625,
+    276.283203125
+   ],
+   "corr": [
+    0.0007531171060321107,
+    0.0007427341748451648,
+    -0.0014082551178314629
+   ],
+   "max_abs_corr": 0.0026658761115044205,
+   "corr_plain": [
+    0.8491545332595178,
+    0.8437038330932048,
+    0.7564261028694435
+   ],
+   "entropy_plain": [
+    4.728856308020846,
+    4.735563486136711,
+    4.994344891645123
+   ]
+  }
+ ],
+ "keysens": [
+  {
+   "image": "Lenna",
+   "component": "master key (1 bit)",
+   "npcr": 99.6148427327474,
+   "uaci": 33.45077215456495,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.61051940917969,
+   "wrong_dec_psnr": 8.623699400229834
+  },
+  {
+   "image": "Lenna",
+   "component": "salt (1 bit)",
+   "npcr": 99.59894816080728,
+   "uaci": 33.50134855781506,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.6117909749349,
+   "wrong_dec_psnr": 8.622769970494897
+  },
+  {
+   "image": "Lenna",
+   "component": "password (1 character)",
+   "npcr": 99.61077372233072,
+   "uaci": 33.49014531553181,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.61802164713541,
+   "wrong_dec_psnr": 8.621083074812177
+  },
+  {
+   "image": "Lenna",
+   "component": "nonce (1 bit)",
+   "npcr": 99.60047403971353,
+   "uaci": 33.457249161464716,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.61725870768228,
+   "wrong_dec_psnr": 8.620024426884846
+  },
+  {
+   "image": "baboon",
+   "component": "master key (1 bit)",
+   "npcr": 99.6063232421875,
+   "uaci": 33.44182880875331,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.61585998535156,
+   "wrong_dec_psnr": 8.763743429783515
+  },
+  {
+   "image": "baboon",
+   "component": "salt (1 bit)",
+   "npcr": 99.61725870768228,
+   "uaci": 33.45830630632787,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.60098266601562,
+   "wrong_dec_psnr": 8.768269675495837
+  },
+  {
+   "image": "baboon",
+   "component": "password (1 character)",
+   "npcr": 99.59996541341147,
+   "uaci": 33.46160190557343,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.62476094563803,
+   "wrong_dec_psnr": 8.777288400106228
+  },
+  {
+   "image": "baboon",
+   "component": "nonce (1 bit)",
+   "npcr": 99.61649576822916,
+   "uaci": 33.48724614560993,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.61802164713541,
+   "wrong_dec_psnr": 8.767000042740975
+  },
+  {
+   "image": "barbara",
+   "component": "master key (1 bit)",
+   "npcr": 99.61433410644531,
+   "uaci": 33.479263205933414,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.62145487467447,
+   "wrong_dec_psnr": 8.94655141466605
+  },
+  {
+   "image": "barbara",
+   "component": "salt (1 bit)",
+   "npcr": 99.61140950520834,
+   "uaci": 33.52195490419474,
+   "npcr_pass": true,
+   "uaci_pass": false,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.60123697916666,
+   "wrong_dec_psnr": 8.94081062330371
+  },
+  {
+   "image": "barbara",
+   "component": "password (1 character)",
+   "npcr": 99.61102803548178,
+   "uaci": 33.49112516914318,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.60886637369791,
+   "wrong_dec_psnr": 8.934806924183142
+  },
+  {
+   "image": "barbara",
+   "component": "nonce (1 bit)",
+   "npcr": 99.60149129231772,
+   "uaci": 33.47507252412683,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.6039072672526,
+   "wrong_dec_psnr": 8.93164173771612
+  },
+  {
+   "image": "monarch",
+   "component": "master key (1 bit)",
+   "npcr": 99.60975646972656,
+   "uaci": 33.43554827122906,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.61636861165366,
+   "wrong_dec_psnr": 8.631387841700425
+  },
+  {
+   "image": "monarch",
+   "component": "salt (1 bit)",
+   "npcr": 99.61268107096353,
+   "uaci": 33.40889226377401,
+   "npcr_pass": true,
+   "uaci_pass": false,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.5978037516276,
+   "wrong_dec_psnr": 8.633558154070107
+  },
+  {
+   "image": "monarch",
+   "component": "password (1 character)",
+   "npcr": 99.59729512532553,
+   "uaci": 33.45741072511361,
+   "npcr_pass": false,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.61013793945312,
+   "wrong_dec_psnr": 8.634848469047414
+  },
+  {
+   "image": "monarch",
+   "component": "nonce (1 bit)",
+   "npcr": 99.60225423177084,
+   "uaci": 33.45943226533777,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.60505167643228,
+   "wrong_dec_psnr": 8.629064878995047
+  },
+  {
+   "image": "Pepper",
+   "component": "master key (1 bit)",
+   "npcr": 99.60238138834634,
+   "uaci": 33.46687616086473,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.60645039876303,
+   "wrong_dec_psnr": 8.084958435608167
+  },
+  {
+   "image": "Pepper",
+   "component": "salt (1 bit)",
+   "npcr": 99.60823059082031,
+   "uaci": 33.47364637586806,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.60912068684897,
+   "wrong_dec_psnr": 8.08480717679994
+  },
+  {
+   "image": "Pepper",
+   "component": "password (1 character)",
+   "npcr": 99.61675008138022,
+   "uaci": 33.457734351064644,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.61204528808594,
+   "wrong_dec_psnr": 8.085853702836935
+  },
+  {
+   "image": "Pepper",
+   "component": "nonce (1 bit)",
+   "npcr": 99.61598714192709,
+   "uaci": 33.41584548451542,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.60543314615884,
+   "wrong_dec_psnr": 8.084480136671846
+  },
+  {
+   "image": "astronaut",
+   "component": "master key (1 bit)",
+   "npcr": 99.60810343424478,
+   "uaci": 33.497999602673104,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.60543314615884,
+   "wrong_dec_psnr": 7.2688870650416675
+  },
+  {
+   "image": "astronaut",
+   "component": "salt (1 bit)",
+   "npcr": 99.61700439453125,
+   "uaci": 33.4760055043339,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.61204528808594,
+   "wrong_dec_psnr": 7.260217971913896
+  },
+  {
+   "image": "astronaut",
+   "component": "password (1 character)",
+   "npcr": 99.59869384765625,
+   "uaci": 33.433291366676876,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.60199991861978,
+   "wrong_dec_psnr": 7.256343803831453
+  },
+  {
+   "image": "astronaut",
+   "component": "nonce (1 bit)",
+   "npcr": 99.62921142578125,
+   "uaci": 33.48613763946333,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.61891174316406,
+   "wrong_dec_psnr": 7.262042084409473
+  },
+  {
+   "image": "chelsea",
+   "component": "master key (1 bit)",
+   "npcr": 99.61153666178384,
+   "uaci": 33.4305712132672,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.61458841959634,
+   "wrong_dec_psnr": 9.355422331046269
+  },
+  {
+   "image": "chelsea",
+   "component": "salt (1 bit)",
+   "npcr": 99.60823059082031,
+   "uaci": 33.47510294197431,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.60962931315103,
+   "wrong_dec_psnr": 9.34693803543276
+  },
+  {
+   "image": "chelsea",
+   "component": "password (1 character)",
+   "npcr": 99.61891174316406,
+   "uaci": 33.45285502913731,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.61649576822916,
+   "wrong_dec_psnr": 9.35436328159757
+  },
+  {
+   "image": "chelsea",
+   "component": "nonce (1 bit)",
+   "npcr": 99.62056477864584,
+   "uaci": 33.48329182543785,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.60886637369791,
+   "wrong_dec_psnr": 9.346264107854354
+  },
+  {
+   "image": "coffee",
+   "component": "master key (1 bit)",
+   "npcr": 99.60250854492188,
+   "uaci": 33.437330457899314,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.60721333821616,
+   "wrong_dec_psnr": 7.082676079724034
+  },
+  {
+   "image": "coffee",
+   "component": "salt (1 bit)",
+   "npcr": 99.61776733398438,
+   "uaci": 33.43883040683721,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.6124267578125,
+   "wrong_dec_psnr": 7.083448874442956
+  },
+  {
+   "image": "coffee",
+   "component": "password (1 character)",
+   "npcr": 99.6117909749349,
+   "uaci": 33.48273383246528,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.60352579752603,
+   "wrong_dec_psnr": 7.077213913965581
+  },
+  {
+   "image": "coffee",
+   "component": "nonce (1 bit)",
+   "npcr": 99.61051940917969,
+   "uaci": 33.45051684410743,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.60365295410156,
+   "wrong_dec_psnr": 7.072291971760284
+  },
+  {
+   "image": "rocket",
+   "component": "master key (1 bit)",
+   "npcr": 99.60441589355469,
+   "uaci": 33.49235434937321,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.60098266601562,
+   "wrong_dec_psnr": 8.219735366976968
+  },
+  {
+   "image": "rocket",
+   "component": "salt (1 bit)",
+   "npcr": 99.60416158040366,
+   "uaci": 33.49336362352558,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.61140950520834,
+   "wrong_dec_psnr": 8.221834626324643
+  },
+  {
+   "image": "rocket",
+   "component": "password (1 character)",
+   "npcr": 99.61942036946616,
+   "uaci": 33.48998425053615,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.61980183919272,
+   "wrong_dec_psnr": 8.23142514844038
+  },
+  {
+   "image": "rocket",
+   "component": "nonce (1 bit)",
+   "npcr": 99.60708618164062,
+   "uaci": 33.4776884590099,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.61458841959634,
+   "wrong_dec_psnr": 8.23376336549766
+  },
+  {
+   "image": "ihc",
+   "component": "master key (1 bit)",
+   "npcr": 99.61204528808594,
+   "uaci": 33.477781208512056,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.61064656575522,
+   "wrong_dec_psnr": 8.412611906289788
+  },
+  {
+   "image": "ihc",
+   "component": "salt (1 bit)",
+   "npcr": 99.60962931315103,
+   "uaci": 33.48800609314364,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.60759480794272,
+   "wrong_dec_psnr": 8.407170785246175
+  },
+  {
+   "image": "ihc",
+   "component": "password (1 character)",
+   "npcr": 99.60047403971353,
+   "uaci": 33.43474893008961,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.61458841959634,
+   "wrong_dec_psnr": 8.414771715052717
+  },
+  {
+   "image": "ihc",
+   "component": "nonce (1 bit)",
+   "npcr": 99.62107340494791,
+   "uaci": 33.465311387005976,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.61357116699219,
+   "wrong_dec_psnr": 8.401648108148542
+  },
+  {
+   "image": "retina",
+   "component": "master key (1 bit)",
+   "npcr": 99.61318969726562,
+   "uaci": 33.509624206941886,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.6100107828776,
+   "wrong_dec_psnr": 7.077054725819696
+  },
+  {
+   "image": "retina",
+   "component": "salt (1 bit)",
+   "npcr": 99.60950215657553,
+   "uaci": 33.46394158656301,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.6056874593099,
+   "wrong_dec_psnr": 7.077436240697881
+  },
+  {
+   "image": "retina",
+   "component": "password (1 character)",
+   "npcr": 99.60886637369791,
+   "uaci": 33.47513884500739,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.61191813151041,
+   "wrong_dec_psnr": 7.081550266735766
+  },
+  {
+   "image": "retina",
+   "component": "nonce (1 bit)",
+   "npcr": 99.6002197265625,
+   "uaci": 33.473841847937095,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.60848490397134,
+   "wrong_dec_psnr": 7.076207460907508
+  },
+  {
+   "image": "hubble",
+   "component": "master key (1 bit)",
+   "npcr": 99.61013793945312,
+   "uaci": 33.42534532733992,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.60110982259116,
+   "wrong_dec_psnr": 5.602324439133931
+  },
+  {
+   "image": "hubble",
+   "component": "salt (1 bit)",
+   "npcr": 99.60530598958334,
+   "uaci": 33.43842998828763,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.61357116699219,
+   "wrong_dec_psnr": 5.600416953879752
+  },
+  {
+   "image": "hubble",
+   "component": "password (1 character)",
+   "npcr": 99.61064656575522,
+   "uaci": 33.46969006108303,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.60352579752603,
+   "wrong_dec_psnr": 5.602380695219282
+  },
+  {
+   "image": "hubble",
+   "component": "nonce (1 bit)",
+   "npcr": 99.61191813151041,
+   "uaci": 33.470826990464154,
+   "npcr_pass": true,
+   "uaci_pass": true,
+   "tag_rejected": true,
+   "wrong_dec_npcr": 99.60810343424478,
+   "wrong_dec_psnr": 5.602833156157035
+  }
+ ],
+ "robust": [
+  {
+   "image": "Lenna",
+   "attack": "salt-and-pepper 0.1%",
+   "accepted": false,
+   "psnr_no_tag": 17.939249074349693,
+   "pixels_wrong_pct": 31.20574951171875
+  },
+  {
+   "image": "Lenna",
+   "attack": "salt-and-pepper 1.0%",
+   "accepted": false,
+   "psnr_no_tag": 10.101806582288784,
+   "pixels_wrong_pct": 97.41249084472656
+  },
+  {
+   "image": "Lenna",
+   "attack": "occlusion 1/16",
+   "accepted": false,
+   "psnr_no_tag": 9.57640590661444,
+   "pixels_wrong_pct": 99.17564392089844
+  },
+  {
+   "image": "Lenna",
+   "attack": "occlusion 1/4",
+   "accepted": false,
+   "psnr_no_tag": 8.617212894824242,
+   "pixels_wrong_pct": 100.0
+  },
+  {
+   "image": "baboon",
+   "attack": "salt-and-pepper 0.1%",
+   "accepted": false,
+   "psnr_no_tag": 18.297353396425134,
+   "pixels_wrong_pct": 29.874420166015625
+  },
+  {
+   "image": "baboon",
+   "attack": "salt-and-pepper 1.0%",
+   "accepted": false,
+   "psnr_no_tag": 10.254134351392576,
+   "pixels_wrong_pct": 97.47657775878906
+  },
+  {
+   "image": "baboon",
+   "attack": "occlusion 1/16",
+   "accepted": false,
+   "psnr_no_tag": 9.736925658168929,
+   "pixels_wrong_pct": 99.17678833007812
+  },
+  {
+   "image": "baboon",
+   "attack": "occlusion 1/4",
+   "accepted": false,
+   "psnr_no_tag": 8.77621984340945,
+   "pixels_wrong_pct": 100.0
+  },
+  {
+   "image": "barbara",
+   "attack": "salt-and-pepper 0.1%",
+   "accepted": false,
+   "psnr_no_tag": 18.48276661831973,
+   "pixels_wrong_pct": 29.70123291015625
+  },
+  {
+   "image": "barbara",
+   "attack": "salt-and-pepper 1.0%",
+   "accepted": false,
+   "psnr_no_tag": 10.458718878197299,
+   "pixels_wrong_pct": 97.25799560546875
+  },
+  {
+   "image": "barbara",
+   "attack": "occlusion 1/16",
+   "accepted": false,
+   "psnr_no_tag": 9.902001894319422,
+   "pixels_wrong_pct": 99.17335510253906
+  },
+  {
+   "image": "barbara",
+   "attack": "occlusion 1/4",
+   "accepted": false,
+   "psnr_no_tag": 8.947657424518876,
+   "pixels_wrong_pct": 100.0
+  },
+  {
+   "image": "monarch",
+   "attack": "salt-and-pepper 0.1%",
+   "accepted": false,
+   "psnr_no_tag": 18.07458370764233,
+   "pixels_wrong_pct": 30.04150390625
+  },
+  {
+   "image": "monarch",
+   "attack": "salt-and-pepper 1.0%",
+   "accepted": false,
+   "psnr_no_tag": 10.1630109161246,
+   "pixels_wrong_pct": 97.25608825683594
+  },
+  {
+   "image": "monarch",
+   "attack": "occlusion 1/16",
+   "accepted": false,
+   "psnr_no_tag": 9.601731404169131,
+   "pixels_wrong_pct": 99.17411804199219
+  },
+  {
+   "image": "monarch",
+   "attack": "occlusion 1/4",
+   "accepted": false,
+   "psnr_no_tag": 8.626847456715216,
+   "pixels_wrong_pct": 100.0
+  },
+  {
+   "image": "Pepper",
+   "attack": "salt-and-pepper 0.1%",
+   "accepted": false,
+   "psnr_no_tag": 17.389728082780266,
+   "pixels_wrong_pct": 31.435012817382812
+  },
+  {
+   "image": "Pepper",
+   "attack": "salt-and-pepper 1.0%",
+   "accepted": false,
+   "psnr_no_tag": 9.561015238993155,
+   "pixels_wrong_pct": 97.52769470214844
+  },
+  {
+   "image": "Pepper",
+   "attack": "occlusion 1/16",
+   "accepted": false,
+   "psnr_no_tag": 9.04771561991282,
+   "pixels_wrong_pct": 99.17526245117188
+  },
+  {
+   "image": "Pepper",
+   "attack": "occlusion 1/4",
+   "accepted": false,
+   "psnr_no_tag": 8.071910259185698,
+   "pixels_wrong_pct": 100.0
+  },
+  {
+   "image": "astronaut",
+   "attack": "salt-and-pepper 0.1%",
+   "accepted": false,
+   "psnr_no_tag": 16.606592392872514,
+   "pixels_wrong_pct": 30.721282958984375
+  },
+  {
+   "image": "astronaut",
+   "attack": "salt-and-pepper 1.0%",
+   "accepted": false,
+   "psnr_no_tag": 8.7905115166773,
+   "pixels_wrong_pct": 97.24540710449219
+  },
+  {
+   "image": "astronaut",
+   "attack": "occlusion 1/16",
+   "accepted": false,
+   "psnr_no_tag": 8.224280430986731,
+   "pixels_wrong_pct": 99.1790771484375
+  },
+  {
+   "image": "astronaut",
+   "attack": "occlusion 1/4",
+   "accepted": false,
+   "psnr_no_tag": 7.273817879327784,
+   "pixels_wrong_pct": 100.0
+  },
+  {
+   "image": "chelsea",
+   "attack": "salt-and-pepper 0.1%",
+   "accepted": false,
+   "psnr_no_tag": 18.786433313771806,
+   "pixels_wrong_pct": 30.442047119140625
+  },
+  {
+   "image": "chelsea",
+   "attack": "salt-and-pepper 1.0%",
+   "accepted": false,
+   "psnr_no_tag": 10.87746038333524,
+   "pixels_wrong_pct": 97.27020263671875
+  },
+  {
+   "image": "chelsea",
+   "attack": "occlusion 1/16",
+   "accepted": false,
+   "psnr_no_tag": 10.305917259472565,
+   "pixels_wrong_pct": 99.17869567871094
+  },
+  {
+   "image": "chelsea",
+   "attack": "occlusion 1/4",
+   "accepted": false,
+   "psnr_no_tag": 9.344255202927094,
+   "pixels_wrong_pct": 100.0
+  },
+  {
+   "image": "coffee",
+   "attack": "salt-and-pepper 0.1%",
+   "accepted": false,
+   "psnr_no_tag": 16.35118434202075,
+   "pixels_wrong_pct": 31.359481811523438
+  },
+  {
+   "image": "coffee",
+   "attack": "salt-and-pepper 1.0%",
+   "accepted": false,
+   "psnr_no_tag": 8.590332130391419,
+   "pixels_wrong_pct": 97.39112854003906
+  },
+  {
+   "image": "coffee",
+   "attack": "occlusion 1/16",
+   "accepted": false,
+   "psnr_no_tag": 8.05221606532014,
+   "pixels_wrong_pct": 99.1668701171875
+  },
+  {
+   "image": "coffee",
+   "attack": "occlusion 1/4",
+   "accepted": false,
+   "psnr_no_tag": 7.085468256557692,
+   "pixels_wrong_pct": 99.99961853027344
+  },
+  {
+   "image": "rocket",
+   "attack": "salt-and-pepper 0.1%",
+   "accepted": false,
+   "psnr_no_tag": 17.83015168926395,
+   "pixels_wrong_pct": 29.4769287109375
+  },
+  {
+   "image": "rocket",
+   "attack": "salt-and-pepper 1.0%",
+   "accepted": false,
+   "psnr_no_tag": 9.734157529852082,
+   "pixels_wrong_pct": 97.43309020996094
+  },
+  {
+   "image": "rocket",
+   "attack": "occlusion 1/16",
+   "accepted": false,
+   "psnr_no_tag": 9.20032199381981,
+   "pixels_wrong_pct": 99.17030334472656
+  },
+  {
+   "image": "rocket",
+   "attack": "occlusion 1/4",
+   "accepted": false,
+   "psnr_no_tag": 8.236238995263205,
+   "pixels_wrong_pct": 100.0
+  },
+  {
+   "image": "ihc",
+   "attack": "salt-and-pepper 0.1%",
+   "accepted": false,
+   "psnr_no_tag": 17.727343259005753,
+   "pixels_wrong_pct": 31.035614013671875
+  },
+  {
+   "image": "ihc",
+   "attack": "salt-and-pepper 1.0%",
+   "accepted": false,
+   "psnr_no_tag": 9.922945779372366,
+   "pixels_wrong_pct": 97.36747741699219
+  },
+  {
+   "image": "ihc",
+   "attack": "occlusion 1/16",
+   "accepted": false,
+   "psnr_no_tag": 9.379398435206337,
+   "pixels_wrong_pct": 99.17488098144531
+  },
+  {
+   "image": "ihc",
+   "attack": "occlusion 1/4",
+   "accepted": false,
+   "psnr_no_tag": 8.420016910266144,
+   "pixels_wrong_pct": 100.0
+  },
+  {
+   "image": "retina",
+   "attack": "salt-and-pepper 0.1%",
+   "accepted": false,
+   "psnr_no_tag": 16.457234646764384,
+   "pixels_wrong_pct": 30.85174560546875
+  },
+  {
+   "image": "retina",
+   "attack": "salt-and-pepper 1.0%",
+   "accepted": false,
+   "psnr_no_tag": 8.596439142239573,
+   "pixels_wrong_pct": 97.33352661132812
+  },
+  {
+   "image": "retina",
+   "attack": "occlusion 1/16",
+   "accepted": false,
+   "psnr_no_tag": 8.037995740751589,
+   "pixels_wrong_pct": 99.18136596679688
+  },
+  {
+   "image": "retina",
+   "attack": "occlusion 1/4",
+   "accepted": false,
+   "psnr_no_tag": 7.07568572153514,
+   "pixels_wrong_pct": 100.0
+  },
+  {
+   "image": "hubble",
+   "attack": "salt-and-pepper 0.1%",
+   "accepted": false,
+   "psnr_no_tag": 15.154456788612558,
+   "pixels_wrong_pct": 29.606246948242188
+  },
+  {
+   "image": "hubble",
+   "attack": "salt-and-pepper 1.0%",
+   "accepted": false,
+   "psnr_no_tag": 7.106379983289313,
+   "pixels_wrong_pct": 97.32131958007812
+  },
+  {
+   "image": "hubble",
+   "attack": "occlusion 1/16",
+   "accepted": false,
+   "psnr_no_tag": 6.5611133383349705,
+   "pixels_wrong_pct": 99.16725158691406
+  },
+  {
+   "image": "hubble",
+   "attack": "occlusion 1/4",
+   "accepted": false,
+   "psnr_no_tag": 5.59889875019627,
+   "pixels_wrong_pct": 100.0
+  }
+ ],
+ "special": {
+  "black": {
+   "entropy": [
+    7.999243653435032,
+    7.999254421956334,
+    7.99939329080785
+   ],
+   "chi2": [
+    275.62109375,
+    271.798828125,
+    220.73828125
+   ],
+   "corr": [
+    -0.00023947922336452665,
+    -0.000838732869088925,
+    -2.822812126235628e-05
+   ],
+   "max_abs_corr": 0.0032004014560408243
+  },
+  "white": {
+   "entropy": [
+    7.999280137345631,
+    7.999282973822744,
+    7.999305848909222
+   ],
+   "chi2": [
+    262.0078125,
+    259.953125,
+    251.755859375
+   ],
+   "corr": [
+    -0.0006237702512130171,
+    -0.0034804017036500837,
+    -0.0005033872484165391
+   ],
+   "max_abs_corr": 0.00518809144131927
+  }
+ },
+ "localcrit": {
+  "trials": 20000,
+  "lo": 7.89928793494139,
+  "hi": 7.905547437523241,
+  "mean": 7.902461040667884
+ },
+ "timing": {
+  "image": "baboon",
+  "password_kdf": 0.07740174799994293,
+  "key_setup_total": 0.3011257089999617,
+  "encrypt": 0.13076093050005966,
+  "decrypt": 0.1647357199998396,
+  "keystream_only": 0.08048399549988972,
+  "aes_gcm_encrypt": 0.0001396825000483659
+ }
+}

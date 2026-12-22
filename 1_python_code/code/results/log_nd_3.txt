@@ -1,0 +1,4 @@
+['C:rounds2', 'C:aes_ctr', 'B:hlc_h2']
+C rounds2 acc 1.0000 [1.0000, 1.0000] p=0.00e+00 auc 1.0000  groups 288/288  1099s
+C aes_ctr acc 0.4988 [0.4970, 0.5006] p=8.96e-01 auc 0.4988  groups 144/288  937s
+B hlc_h2 acc 0.4963 [0.4907, 0.5019] p=9.04e-01 auc 0.4953  groups 30/60  1066s

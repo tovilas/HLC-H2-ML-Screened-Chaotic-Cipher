@@ -1,0 +1,5 @@
+['C:hlc_h2', 'C:no_perm', 'C:aes_ctr_reused', 'B:aes_ctr']
+C hlc_h2 acc 0.4990 [0.4972, 0.5008] p=8.71e-01 auc 0.4999  groups 144/288  1081s
+C no_perm acc 1.0000 [1.0000, 1.0000] p=0.00e+00 auc 1.0000  groups 288/288  977s
+C aes_ctr_reused acc 1.0000 [1.0000, 1.0000] p=0.00e+00 auc 1.0000  groups 288/288  945s
+B aes_ctr acc 0.5007 [0.4952, 0.5063] p=3.99e-01 auc 0.4996  groups 29/60  1023s

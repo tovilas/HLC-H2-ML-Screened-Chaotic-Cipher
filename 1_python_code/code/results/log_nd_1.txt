@@ -1,0 +1,5 @@
+['C:single_tap', 'C:sbox_identity', 'A:hlc_h2', 'B:urandom']
+C single_tap acc 0.5012 [0.4994, 0.5030] p=8.97e-02 auc 0.5006  groups 144/288  1080s
+C sbox_identity acc 0.9770 [0.9765, 0.9776] p=0.00e+00 auc 0.9945  groups 281/288  912s
+A hlc_h2 acc 0.5009 [0.4984, 0.5035] p=2.43e-01 auc 0.5017  groups 72/144  836s
+B urandom acc 0.5004 [0.4948, 0.5060] p=4.43e-01 auc 0.4990  groups 30/60  1026s

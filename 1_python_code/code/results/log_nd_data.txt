@@ -1,0 +1,12 @@
+hlc_h2 done
+single_tap done
+fwd_only done
+rounds2 done
+no_perm done
+sbox_identity done
+xor_chain done
+aes_ctr done
+aes_ctr_reused done
+ks hlc_h2 done
+ks aes_ctr done
+ks urandom done
